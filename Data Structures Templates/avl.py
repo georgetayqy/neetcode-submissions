@@ -268,6 +268,13 @@ class AVL:
 
     @staticmethod
     def inorder_traversal(root: "AVL", output: list) -> None:
+        """
+        Inorder traversal of the AVL Tree.
+
+        @param root: The tree to traverse
+        @param output: The output list
+        """
+
         if not root:
             return
 
